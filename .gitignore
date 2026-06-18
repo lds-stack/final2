@@ -1,0 +1,5 @@
+*.obj
+*.exe
+*.dat
+build.bat
+compile.rsp
